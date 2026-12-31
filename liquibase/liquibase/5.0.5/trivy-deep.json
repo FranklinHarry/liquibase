@@ -3,8 +3,8 @@
   "Trivy": {
     "Version": "0.69.3"
   },
-  "ReportID": "01a2c7ff-8ade-7543-80d8-e73bc6cd0f8a",
-  "CreatedAt": "2026-12-30T17:29:02.942345982Z",
+  "ReportID": "01a2cd33-548f-71f5-8bf3-66acbc83e152",
+  "CreatedAt": "2026-12-31T17:43:42.991129542Z",
   "ArtifactName": "/tmp/extracted-deps",
   "ArtifactType": "filesystem",
   "Results": [
